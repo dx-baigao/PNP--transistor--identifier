@@ -1,6 +1,6 @@
 # PNP三极管电极识别器
 
-基于 AT89C51 + ADC0832 + LM358N 的 Proteus 仿真项目。
+基于 AT89C51 + ADC0832 + LM358N 的 Proteus 仿真项目，使用DeepSeek Harness辅助完成。
 
 ## 任务描述
 
